@@ -80,14 +80,19 @@ nslookup srv-zbx-01.vln.local 10.10.1.1
 ```
 
 ### Validation Screenshots
+
 * **Hyper-V 802.1Q Trunk Configuration:**
-  ![Hyper-V Trunk](./assets/hyper-trunk.png)
+
+  ![Hyper-V Trunk](./assets/hyperv-trunk.png)
 
 * **OPNsense VLAN Interface Assignments:**
+
   ![OPNsense VLANs](./assets/opnsense-vlans.png)
 
 * **Inter-VLAN Firewall Rules:**
+
   ![Firewall Rules](./assets/opnsense-firewall-rules.png)
 
 * **Internal DNS Resolution (`vln.local`):**
+
   ![DNS Validation](./assets/dns-nslookup.png)
