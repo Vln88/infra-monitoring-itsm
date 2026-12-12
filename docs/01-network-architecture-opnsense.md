@@ -76,7 +76,6 @@ Configured static `A` records under **Services > Unbound DNS > Overrides** for t
 
 ```cmd
 nslookup srv-zbx-01.vln.local 10.10.1.1
-# Expected output: Address: 10.10.20.10
 ```
 
 ### Validation Screenshots
