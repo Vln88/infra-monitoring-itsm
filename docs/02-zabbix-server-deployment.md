@@ -110,4 +110,4 @@ Added `FW-VLN-01` in Zabbix under the `Firewalls` group using the **`OPNsense by
 ## References
 
 - [Zabbix 8.0 Download & Setup Guide](https://www.zabbix.com/download?zabbix=8.0&os_distribution=ubuntu&os_version=26.04&components=server_frontend_agent_2&db=pgsql&ws=nginx)
-- [Zabbix Documentation — Debian/Ubuntu Package Installation](https://www.zabbix.com/documentation/current/en/manual/installation/install/packages/debian_ubuntu)
+- [Zabbix 8.0 Documentation — Notes on Installation from Packages](https://www.zabbix.com/documentation/8.0/en/manual/installation/install/packages)
